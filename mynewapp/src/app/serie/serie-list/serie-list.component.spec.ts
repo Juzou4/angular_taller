@@ -20,4 +20,4 @@ describe('SerieList', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
-});
+});//jol
