@@ -3,15 +3,13 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { SerieModule } from './serie/serie.module';
 
 @NgModule({
   declarations: [
     App
   ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule
-  ],
+  imports: [ BrowserModule, AppRoutingModule, SerieModule],
   providers: [
     provideBrowserGlobalErrorListeners()
   ],
